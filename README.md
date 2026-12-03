@@ -1,3 +1,18 @@
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://docs.streamwright.net/img/readme/logo-dark-mode.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://docs.streamwright.net/img/readme/logo.svg">
+    <img alt="StreamWright" src="https://docs.streamwright.net/img/readme/logo-tile.svg" height="92">
+  </picture>
+</div>
+<p align="center">
+  <a href="https://karthick-jaganathan.github.io/streamwright-hub/index.json">Connector index</a>
+  ·
+  <a href="https://docs.streamwright.net/connectors/">Connectors documentation</a>
+  ·
+  <a href="https://github.com/karthick-jaganathan/streamwright">StreamWright on GitHub</a>
+</p>
+
 # StreamWright Hub
 
 The connector registry for [StreamWright](https://github.com/karthick-jaganathan/streamwright).
